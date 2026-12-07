@@ -1,7 +1,7 @@
 {
   "schemaVersion": "4.0.0",
-  "generatedAt": "2026-11-26T15:18:24.160Z",
-  "totalThemes": 12,
+  "generatedAt": "2026-12-07T17:10:13.146Z",
+  "totalThemes": 13,
   "themes": [
     {
       "id": "abyssal-octopus",
@@ -38,7 +38,7 @@
         "hasCustomFont": false,
         "hasReactiveVfx": true
       },
-      "updatedAt": "2026-11-26T15:18:23.991Z"
+      "updatedAt": "2026-12-07T17:10:12.991Z"
     },
     {
       "id": "cyber-neon",
@@ -74,7 +74,7 @@
         "hasCustomFont": false,
         "hasReactiveVfx": true
       },
-      "updatedAt": "2026-11-26T15:18:24.005Z"
+      "updatedAt": "2026-12-07T17:10:13.004Z"
     },
     {
       "id": "halloween-2026",
@@ -113,7 +113,7 @@
         "hasCustomFont": true,
         "hasReactiveVfx": true
       },
-      "updatedAt": "2026-11-26T15:18:24.027Z"
+      "updatedAt": "2026-12-07T17:10:13.024Z"
     },
     {
       "id": "itachi",
@@ -150,7 +150,7 @@
         "hasCustomFont": false,
         "hasReactiveVfx": true
       },
-      "updatedAt": "2026-11-26T15:18:24.078Z"
+      "updatedAt": "2026-12-07T17:10:13.067Z"
     },
     {
       "id": "matrix-code",
@@ -188,7 +188,44 @@
         "hasCustomFont": false,
         "hasReactiveVfx": true
       },
-      "updatedAt": "2026-11-26T15:18:24.086Z"
+      "updatedAt": "2026-12-07T17:10:13.075Z"
+    },
+    {
+      "id": "new-year",
+      "name": "Новый год",
+      "author": "OctoCore",
+      "version": "1.0.0",
+      "description": "Официальная новогодняя тема Obxodka: глубокая праздничная полночь, тёплое золотое сияние гирлянд и северного неба, ледяные акценты Fluent 2, 9-Slice рамка со звёздами, падающие снежинки с золотыми искрами и новогодний статус подключения",
+      "tags": [
+        "newyear",
+        "winter",
+        "holiday",
+        "snow",
+        "gold",
+        "festive",
+        "dark",
+        "official"
+      ],
+      "supportedApps": [
+        "*"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/OctoCore-Dev/themes/main/themes/new-year/icon.png",
+      "previewUrl": "https://raw.githubusercontent.com/OctoCore-Dev/themes/main/themes/new-year/preview.png",
+      "primaryColor": "#FFD166",
+      "backgroundColor": "#07111F",
+      "accentColor": "#60CDFF",
+      "features": {
+        "hasSounds": false,
+        "hasVideo": false,
+        "hasFrames": true,
+        "hasIdolButton": false,
+        "hasButtonVideo": false,
+        "hasParticles": true,
+        "hasScreenOverlay": true,
+        "hasCustomFont": false,
+        "hasReactiveVfx": true
+      },
+      "updatedAt": "2026-12-07T17:10:13.079Z"
     },
     {
       "id": "nordic-frost",
@@ -225,7 +262,7 @@
         "hasCustomFont": false,
         "hasReactiveVfx": true
       },
-      "updatedAt": "2026-11-26T15:18:24.094Z"
+      "updatedAt": "2026-12-07T17:10:13.088Z"
     },
     {
       "id": "russia",
@@ -262,7 +299,7 @@
         "hasCustomFont": false,
         "hasReactiveVfx": true
       },
-      "updatedAt": "2026-11-26T15:18:24.111Z"
+      "updatedAt": "2026-12-07T17:10:13.102Z"
     },
     {
       "id": "russian-winter",
@@ -300,7 +337,7 @@
         "hasCustomFont": false,
         "hasReactiveVfx": true
       },
-      "updatedAt": "2026-11-26T15:18:24.124Z"
+      "updatedAt": "2026-12-07T17:10:13.114Z"
     },
     {
       "id": "sakura",
@@ -336,7 +373,7 @@
         "hasCustomFont": false,
         "hasReactiveVfx": true
       },
-      "updatedAt": "2026-11-26T15:18:24.134Z"
+      "updatedAt": "2026-12-07T17:10:13.123Z"
     },
     {
       "id": "shadow-monarch",
@@ -373,7 +410,7 @@
         "hasCustomFont": false,
         "hasReactiveVfx": true
       },
-      "updatedAt": "2026-11-26T15:18:24.142Z"
+      "updatedAt": "2026-12-07T17:10:13.130Z"
     },
     {
       "id": "solar-gold",
@@ -410,7 +447,7 @@
         "hasCustomFont": false,
         "hasReactiveVfx": true
       },
-      "updatedAt": "2026-11-26T15:18:24.152Z"
+      "updatedAt": "2026-12-07T17:10:13.138Z"
     },
     {
       "id": "synthwave-retrowave",
@@ -447,7 +484,7 @@
         "hasCustomFont": false,
         "hasReactiveVfx": true
       },
-      "updatedAt": "2026-11-26T15:18:24.160Z"
+      "updatedAt": "2026-12-07T17:10:13.146Z"
     }
   ]
 }
