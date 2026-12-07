@@ -1,0 +1,132 @@
+{
+  "$schema": "../../schemas/theme.v4.json",
+  "id": "new-year",
+  "name": "Новый год",
+  "author": "OctoCore",
+  "version": "1.0.0",
+  "description": "Официальная новогодняя тема Obxodka: глубокая праздничная полночь, тёплое золотое сияние гирлянд и северного неба, ледяные акценты Fluent 2, 9-Slice рамка со звёздами, падающие снежинки с золотыми искрами и новогодний статус подключения",
+  "tags": [
+    "newyear",
+    "winter",
+    "holiday",
+    "snow",
+    "gold",
+    "festive",
+    "dark",
+    "official"
+  ],
+  "supportedApps": [
+    "*"
+  ],
+  "core": {
+    "colors": {
+      "BgBase": "#07111F",
+      "BgSurface": "#0F1E33",
+      "BgElevated": "#162B47",
+      "BgInput": "#0B1728",
+      "Primary": "#FFD166",
+      "PrimaryBright": "#FFE599",
+      "PrimaryDim": "#3A311D",
+      "Accent": "#60CDFF",
+      "TextPrimary": "#F8FAFC",
+      "TextSecondary": "#CBD5E1",
+      "TextMuted": "#8BA3C0",
+      "SolidBorderDark": "#1E3656",
+      "BorderSubtle": "#1A2F4A",
+      "BorderMedium": "#FFD166",
+      "Success": "#34D399",
+      "Warning": "#FBBF24",
+      "Error": "#FF4D6D"
+    },
+    "gradients": {
+      "PrimaryGradient": {
+        "angle": 90,
+        "stops": [
+          "#FFD166",
+          "#F59E0B",
+          "#60CDFF"
+        ]
+      },
+      "SurfaceGradient": {
+        "angle": 135,
+        "stops": [
+          "#152942",
+          "#0B182A",
+          "#07111F"
+        ]
+      }
+    },
+    "ui": {
+      "CornerRadius": 16,
+      "BlurIntensity": 26,
+      "BorderThickness": 1.25,
+      "CardOpacity": 0.86
+    }
+  },
+  "background": {
+    "type": "image",
+    "imageSource": "assets/bg.png",
+    "fallbackImage": "assets/bg.png",
+    "opacity": 0.52
+  },
+  "decorations": {
+    "screenFrame": "assets/frames/newyear_frame.png",
+    "screenFrameMobile": "assets/frames/newyear_frame_mobile.png",
+    "frameSlice": {
+      "top": 56,
+      "right": 56,
+      "bottom": 56,
+      "left": 56
+    },
+    "frameSliceMobile": {
+      "top": 48,
+      "right": 48,
+      "bottom": 48,
+      "left": 48
+    }
+  },
+  "layout": {
+    "buttonPosition": "center",
+    "speedWidget": "graph",
+    "serverCardStyle": "glass",
+    "showQuickToggles": true
+  },
+  "vfx": {
+    "particles": "snow",
+    "particleSprite": "assets/particles/snowflake.png",
+    "particleSprites": [
+      "assets/particles/snowflake.png",
+      "assets/particles/gold_star.png"
+    ],
+    "intensity": 0.72,
+    "speed": 0.78,
+    "size": 1.1,
+    "interactiveParticles": true,
+    "trafficReactive": true,
+    "parallaxIntensity": 0.3,
+    "screenOverlay": "aurora",
+    "trafficGraphStyle": "aurora_ribbon",
+    "buttonLoaderStyle": "crystal",
+    "statusText": {
+      "disconnected": "НЕ В СЕТИ",
+      "connecting": "ЗАЖИГАЕМ ОГНИ...",
+      "connected": "С НОВЫМ ГОДОМ!",
+      "error": "ОШИБКА СЕТИ",
+      "buttonIdle": "ПОДКЛЮЧИТЬ",
+      "buttonConnecting": "СЕКУНДУ...",
+      "buttonConnected": "В СЕТИ"
+    },
+    "activeOverrides": {
+      "accentColor": "#FFD166",
+      "glowColor": "#FFE599",
+      "particleSpeedMultiplier": 1.45,
+      "screenOverlay": "aurora"
+    },
+    "glow": {
+      "intensity": 1.25,
+      "radius": 34,
+      "coreColor": "#FFD166",
+      "bloomColor": "#60CDFF"
+    }
+  }
+}
